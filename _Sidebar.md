@@ -1,8 +1,6 @@
-## Przegląd rynku
-***
-asdasdasd
+## Przegląd Rozwiązań
 
-***
+* [Automat z żabki]()
 
 
 
