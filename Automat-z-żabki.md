@@ -3,12 +3,18 @@ Jest to w pełni zautomatyzowany, profesjonalny ekspres ciśnieniowy. Urządzeni
 
 ***
 Zalety: 
+* Wydajność
 
+* Prosty interfejs
+
+* Powtarzalność
 
 
 ***
 Wady: 
+* Brak systemu płatności
 
+*  
 
 ***
 
