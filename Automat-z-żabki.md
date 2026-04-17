@@ -14,7 +14,8 @@ Zalety:
 Wady: 
 * Brak systemu płatności
 
-*  
+* Wymaga uwagi personelu 
+
 
 ***
 
