@@ -1,19 +1,19 @@
-Jest to w pełni zautomatyzowany, profesjonalny ekspres ciśnieniowy. Urządzenie zostało zaprojektowane do pracy ciągłej w miejscach o dużym natężeniu ruchu, gdzie kluczowy jest czas przygotowania napoju i minimalna obsługa ze strony personelu.
+Ekspres konsumencki z wyświetlaczem to domowe urządzenie do przygotowywania kawy, wyposażone w ekran umożliwiający obsługę funkcji i ustawień. Tego typu modele są przeznaczone dla użytkowników indywidualnych i stanowią odrębną kategorię od urządzeń gastronomicznych lub profesjonalnych.
 
 ***
 Zalety: 
-* Wydajność
+* Estetyczny i nowoczesny wygląd
 
-* Prosty interfejs
+* Prosty w obsłudze
 
-* Powtarzalność
+* Możliwość wyświetlania komunikatów o błędach lub konieczności czyszczenia
 
 
 ***
 Wady: 
-* Brak systemu płatności
+* wysoka cena względem manualnych rozwiązań
 
-* Wymaga uwagi personelu 
+* bardziej skomplikowana obsługa serwisowa
 
 
 ***
