@@ -1,7 +1,9 @@
+# Opis
 Ekspres konsumencki z wyświetlaczem to domowe urządzenie do przygotowywania kawy, wyposażone w ekran umożliwiający obsługę funkcji i ustawień. Tego typu modele są przeznaczone dla użytkowników indywidualnych i stanowią odrębną kategorię od urządzeń gastronomicznych lub profesjonalnych.
 
-***
-Zalety: 
+# Analiza rozwiązania
+
+**Zalety:**
 * Estetyczny i nowoczesny wygląd
 
 * Prosty w obsłudze
@@ -10,7 +12,7 @@ Zalety:
 
 
 ***
-Wady: 
+**Wady:**
 * Wysoka cena względem manualnych rozwiązań
 
 * Bardziej skomplikowana obsługa serwisowa
