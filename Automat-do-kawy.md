@@ -1,7 +1,8 @@
-Jest to w pełni zautomatyzowany, profesjonalny ekspres ciśnieniowy. Urządzenie zostało zaprojektowane do pracy ciągłej w miejscach o dużym natężeniu ruchu, gdzie kluczowy jest czas przygotowania napoju i minimalna obsługa ze strony personelu.
+Samodzielna maszyna sprzedająca, zaprojektowana do pracy w miejscach publicznych bez nadzoru personelu. Urządzenie przechowuje własny zapas kubków, mieszadełek oraz składników w formie sypkiej. Proces przygotowania polega na zmieszaniu odpowiednich proszków z gorącą wodą wewnątrz mikserów maszyny i wydaniu gotowego produktu do automatycznie podanego kubka.
 
 ***
 Zalety: 
+
 * Wydajność
 
 * Prosty interfejs
@@ -11,6 +12,7 @@ Zalety:
 
 ***
 Wady: 
+
 * Brak systemu płatności
 
 * Wymaga uwagi personelu 
