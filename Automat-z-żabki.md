@@ -1,4 +1,3 @@
-# Automat z żabki
 Jest to w pełni zautomatyzowany, profesjonalny ekspres ciśnieniowy. Urządzenie zostało zaprojektowane do pracy ciągłej w miejscach o dużym natężeniu ruchu, gdzie kluczowy jest czas przygotowania napoju i minimalna obsługa ze strony personelu.
 
 ***
