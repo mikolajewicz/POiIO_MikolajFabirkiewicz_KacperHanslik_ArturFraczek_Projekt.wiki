@@ -11,9 +11,9 @@ Zalety:
 
 ***
 Wady: 
-* wysoka cena względem manualnych rozwiązań
+* Wysoka cena względem manualnych rozwiązań
 
-* bardziej skomplikowana obsługa serwisowa
+* Bardziej skomplikowana obsługa serwisowa
 
 
 ***
