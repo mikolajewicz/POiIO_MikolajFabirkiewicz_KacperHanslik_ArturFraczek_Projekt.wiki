@@ -1,7 +1,7 @@
 ## Przegląd Rozwiązań
 
 * [Automat z żabki](Automat-z-żabki)
-* [drugie](drugie-rozwiazanie)
+* [Rozwiązania Konsumenckie](Rozwiązania Konsumenckie)
 * [trzecie](trzecie)
 * [Podsumowanie - założenia projektowe](Podsumowanie-‐-założenia-projektowe)
 ***
