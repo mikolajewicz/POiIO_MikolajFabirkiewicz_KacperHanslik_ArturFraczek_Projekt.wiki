@@ -1,9 +1,8 @@
 Nasza aplikacja będzie zawierać następujące funkcjonalności:
 
-1. a
-2. a
-3. a
-4. a
+1. Wybór rodzaju napoju (kawy/herbaty) z przygotowanego zbioru typów kawy i herbaty.
+2. Wybór rozmiaru napoju.
+3. Określenie ilości cukru w napoju.
 
 ***
 
