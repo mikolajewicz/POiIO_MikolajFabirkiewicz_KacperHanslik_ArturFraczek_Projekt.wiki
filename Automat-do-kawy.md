@@ -1,7 +1,8 @@
+# Opis
 Samodzielna maszyna sprzedająca, zaprojektowana do pracy w miejscach publicznych bez nadzoru personelu. Urządzenie przechowuje własny zapas kubków, mieszadełek oraz składników w formie sypkiej. Proces przygotowania polega na zmieszaniu odpowiednich proszków z gorącą wodą wewnątrz mikserów maszyny i wydaniu gotowego produktu do automatycznie podanego kubka.
 
-***
-Zalety: 
+# Analiza rozwiązania
+**Zalety:**
 
 * Posiada system płatności
 
@@ -11,7 +12,7 @@ Zalety:
 
 
 ***
-Wady: 
+**Wady:**
 
 * Niska jakość produktu
 
