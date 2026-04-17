@@ -3,19 +3,21 @@ Samodzielna maszyna sprzedająca, zaprojektowana do pracy w miejscach publicznyc
 ***
 Zalety: 
 
-* Wydajność
+* Posiada system płatności
 
 * Prosty interfejs
 
-* Powtarzalność
+* Pełna autonomia
 
 
 ***
 Wady: 
 
-* Brak systemu płatności
+* Niska jakość produktu
 
-* Wymaga uwagi personelu 
+* Higiena
+
+* Mały poziom kastomizacji 
 
 
 ***
