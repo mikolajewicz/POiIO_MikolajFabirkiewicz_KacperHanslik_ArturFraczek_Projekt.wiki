@@ -17,7 +17,7 @@ Wady:
 
 * Higiena
 
-* Mały poziom konfigurowalności
+* Niskie możliwości konfiguracyjne
 
 
 ***
