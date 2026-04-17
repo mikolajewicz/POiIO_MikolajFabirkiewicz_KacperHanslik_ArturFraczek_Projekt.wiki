@@ -2,7 +2,7 @@
 
 * [Automat z żabki](Automat-z-żabki)
 * [Rozwiązania Konsumenckie](Rozwiązania-Konsumenckie)
-* [trzecie](trzecie)
+* [Automat do kawy](Automat-do-kawy)
 * [Podsumowanie - założenia projektowe](Podsumowanie-‐-założenia-projektowe)
 ***
 ## Architektura programu
