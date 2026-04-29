@@ -5,10 +5,4 @@ Nasza aplikacja będzie zawierać następujące funkcjonalności:
 3. Wyświetlanie komunikatów serwisowych (uzupełanianie wody i ziaren, opróżnianie fusów).
 4. Przesyłanie sygnału z informacjami dotyczącymi wyborów użytkownika do hipotetycznego urządzenia. 
 
-***
 
-Zakładamy
-
-***
-
-Aplikacja umożliwi
