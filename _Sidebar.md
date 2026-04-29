@@ -8,4 +8,4 @@
 ## Architektura programu
 
 * [Diagram czynności](Diagram-czynności)
-
+* [Diagram przypadków użycia](Diagram-przypadków-użycia)
