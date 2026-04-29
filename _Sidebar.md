@@ -7,4 +7,5 @@
 ***
 ## Architektura programu
 
+* [Diagram czynności](Diagram-czynności)
 
