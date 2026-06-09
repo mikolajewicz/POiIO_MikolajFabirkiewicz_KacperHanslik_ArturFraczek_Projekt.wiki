@@ -14,3 +14,5 @@
 ## Logika Programu
 
 * [Klasa TCoffee](TCoffee)
+
+* [Klasa SensorsModule](SensorsModule)
