@@ -16,3 +16,5 @@
 * [Klasa TCoffee](TCoffee)
 
 * [Klasa SensorsModule](SensorsModule)
+
+* [Klasa CoffeeManager](CoffeeManager)
