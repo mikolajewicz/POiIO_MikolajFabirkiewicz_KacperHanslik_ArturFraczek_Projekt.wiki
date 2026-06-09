@@ -1,7 +1,7 @@
 Nasza aplikacja będzie zawierać następujące funkcjonalności:
 
 1. Interfejs graficzny umożliwiający wybór konkretnego typu napoju z listy produktów (kawy lub gorącej czekolady).
-2. Dostosowanie objętości napoju poprzez wybór predefiniowanego typu dozowania (np. Mały, Średni, Duży).
+2. Dostosowanie objętości napoju poprzez wybór ilości ziaren kawy,mleka i wody.
 3. Wyświetlanie komunikatów serwisowych (uzupełanianie wody i ziaren, opróżnianie fusów).
 4. Przesyłanie sygnału z informacjami dotyczącymi wyborów użytkownika do urządzenia. 
 
