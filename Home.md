@@ -13,4 +13,4 @@ Możliwość pełnej edycji parametrów napojów (woda, mleko, kawa), zapisywani
 
 * System Diagnostyczny i SensorsModule: 
 
-Backendowy moduł czujników symulujący poziomy płynów, gramaturę ziaren oraz przepełnienie pojemnika na fusy z blokadą krytyczną UI.
+Backendowy moduł czujników symulujący poziomy płynów, gramaturę ziaren oraz przepełnienie pojemnika na fusy z blokadą UI.
