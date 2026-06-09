@@ -4,7 +4,7 @@ Klasa `TCoffee` reprezentuje pojedynczy przepis (recepturę) na napój kawowy. J
 
 ---
 
-### ⚙️ Pola prywatne (Atrybuty)
+### Pola prywatne (Atrybuty)
 Klasa bezpiecznie ukrywa cztery podstawowe parametry każdej kawy, zapobiegając niekontrolowanemu dostępowi z zewnątrz:
 * `coffee_name` (`std::string`) – unikalna nazwa napoju (np. Espresso, Latte).
 * `water_amount` (`int`) – objętość wody wymagana do zaparzenia (w mililitrach).
@@ -13,13 +13,13 @@ Klasa bezpiecznie ukrywa cztery podstawowe parametry każdej kawy, zapobiegając
 
 ---
 
-### 🛠️ Konstruktory
+### Konstruktory
 * **`TCoffee()` (Konstruktor domyślny):** Tworzy "pusty" obiekt kawy (nazwa jako pusty tekst, wszystkie surowce ustawione domyślnie na 0).
 * **`TCoffee(std::string name, int water, int coffee, int milk)`:** Tworzy w pełni skonfigurowany obiekt kawy z gotowymi parametrami startowymi.
 
 ---
 
-### 📥 Gettery (Pobieranie danych)
+### Gettery (Pobieranie danych)
 Wszystkie metody pobierające posiadają modyfikator `const`, co gwarantuje, że służą wyłącznie do odczytu danych i nie zmodyfikują stanu obiektu:
 * `getName()` – zwraca nazwę kawy.
 * `getWaterAmount()` – zwraca ilość wody.
@@ -28,7 +28,7 @@ Wszystkie metody pobierające posiadają modyfikator `const`, co gwarantuje, że
 
 ---
 
-### 📤 Settery (Konfiguracja / Edycja)
+### Settery (Konfiguracja / Edycja)
 Służą do modyfikacji parametrów napoju. Są wykorzystywane m.in. podczas edycji i personalizacji przepisów w panelu GUI aplikacji:
 * `defineCoffeName(name)` – ustawia nową nazwę.
 * `defineWaterAmount(amount)` – zmienia ilość wody.
@@ -37,7 +37,7 @@ Służą do modyfikacji parametrów napoju. Są wykorzystywane m.in. podczas edy
 
 ---
 
-### 💾 Metody operacyjne i diagnostyczne
+### Metody operacyjne i diagnostyczne
 
 #### `save(std::ostream& out)`
 Odpowiada za formatowanie danych tekstowych podczas zapisu przepisu na dysk (używane przez `CoffeeManager`). Zapisuje parametry kawy w jednej linii, rozdzielając je średnikami:
@@ -49,7 +49,7 @@ Metoda diagnostyczna wypisująca pełny, sformatowany raport o składnikach kawy
 
 ---
 
-## 🔍 Kod źródłowy klasy
+## Kod źródłowy klasy
 
 <details>
 <summary><b>Rozwiń plik nagłówkowy: TCoffee.h</b></summary>
