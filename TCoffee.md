@@ -1,4 +1,4 @@
-# 📄 Klasa TCoffee
+# Klasa TCoffee
 
 Klasa `TCoffee` reprezentuje pojedynczy przepis (recepturę) na napój kawowy. Jest to podstawowa klasa typu **data-container** (kontener danych), która przechowuje nazwę kawy oraz dokładne proporcje składników potrzebnych do jej zaparzenia.
 
