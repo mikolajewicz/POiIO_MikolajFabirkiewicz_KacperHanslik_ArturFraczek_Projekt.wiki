@@ -6,8 +6,8 @@ Projekt polega na stworzeniu symulatora automatycznego ekspresu do kawy. Aplikac
 * Dynamiczny interfejs użytkownika: 
 Automatyczne generowanie przycisków w czasie rzeczywistym na podstawie plików bazy danych (.txt).
 
-*Personalizacja (Ulubione): 
+* Personalizacja (Ulubione): 
 Możliwość pełnej edycji parametrów napojów (woda, mleko, kawa), zapisywania autorskich przepisów oraz usuwania ich z menu.
 
-*System Diagnostyczny i SensorsModule: 
+* System Diagnostyczny i SensorsModule: 
 Backendowy moduł czujników symulujący poziomy płynów, gramaturę ziaren oraz przepełnienie pojemnika na fusy z blokadą krytyczną UI.
