@@ -2,6 +2,7 @@
 Projekt polega na stworzeniu symulatora automatycznego ekspresu do kawy. Aplikacja będzie pozwalała nam na interaktywne parzenie napojów, dynamiczne zarządzanie przepisami (dodawanie, edycja i usuwanie kaw) oraz monitorowanie stanu technicznego urządzenia dzięki wbudowanemu modułowi serwisowemu.
 
 # Zaimplementowane Funkcjonalności
+
 * Dynamiczny interfejs użytkownika: 
 Automatyczne generowanie przycisków w czasie rzeczywistym na podstawie plików bazy danych (.txt).
 
