@@ -10,3 +10,7 @@
 
 * [Diagram czynności](Diagram-czynności)
 * [Diagram przypadków użycia](Diagram-przypadków-użycia)
+
+## Logika Programu
+
+* [Klasa TCoffee](TCoffee)
