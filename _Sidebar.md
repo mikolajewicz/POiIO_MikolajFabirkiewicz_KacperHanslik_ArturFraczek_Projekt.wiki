@@ -1,3 +1,5 @@
+## [Strona główna](home)
+
 ## Przegląd Rozwiązań
 
 * [Automat z żabki](Automat-z-żabki)
