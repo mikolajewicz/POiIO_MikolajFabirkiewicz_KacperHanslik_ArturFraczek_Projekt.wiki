@@ -1,4 +1,4 @@
-## [Strona główna](home)
+# [Strona główna](home)
 
 ## Przegląd Rozwiązań
 
